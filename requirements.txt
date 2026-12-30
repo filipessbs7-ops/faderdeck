@@ -1,0 +1,8 @@
+flask
+psutil
+pyautogui
+pygetwindow
+screen-brightness-control
+samsungtvws
+wakeonlan
+mss
