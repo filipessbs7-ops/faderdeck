@@ -2,6 +2,8 @@
 
 Painel que abre no celular e controla o PC (volume, brilho, bloqueio, captura de tela, Discord) e uma TV Samsung. Também mostra CPU e memória e registra a estabilidade da internet.
 
+<img src="imagens/faderdeck-pc.png" width="280" alt="Aba do PC, com uso de CPU e memória e botões de ação"> <img src="imagens/faderdeck-tv.png" width="280" alt="Aba da TV, com atalhos e controle remoto">
+
 Python, Flask e Windows.
 
 ## Como abrir
